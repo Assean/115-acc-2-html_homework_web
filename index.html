@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML 基礎練習作業</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc; /* Tailwind slate-50 */
+        }
+        /* Custom scrollbar for code blocks */
+        pre::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        pre::-webkit-scrollbar-track {
+            background: #1e293b; /* Tailwind slate-800 */
+            border-radius: 4px;
+        }
+        pre::-webkit-scrollbar-thumb {
+            background: #475569; /* Tailwind slate-600 */
+            border-radius: 4px;
+        }
+        pre::-webkit-scrollbar-thumb:hover {
+            background: #64748b; /* Tailwind slate-500 */
+        }
+    </style>
+</head>
+<body class="text-slate-800 antialiased leading-relaxed min-h-screen pb-12">
+
+    <header class="bg-indigo-600 text-white shadow-md py-12 px-4 sm:px-6 lg:px-8 mb-10">
+        <div class="max-w-4xl mx-auto text-center">
+            <h1 class="text-3xl md:text-4xl font-bold tracking-tight mb-4">HTML 基礎練習作業</h1>
+            <p class="text-lg md:text-xl text-indigo-100 max-w-2xl mx-auto">
+                這是一份針對初學者的 HTML 練習，旨在幫助你熟悉基本的標籤結構與語法。
+            </p>
+        </div>
+    </header>
+
+    <main class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <section class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden mb-8">
+            <div class="border-b border-slate-200 bg-slate-50 px-6 py-4">
+                <h2 class="text-xl font-semibold text-slate-800 flex items-center">
+                    <svg class="w-6 h-6 mr-2 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    作業目標
+                </h2>
+            </div>
+            <div class="p-6">
+                <p class="text-slate-600 mb-4">
+                    本次作業的目標是建立一個簡單的「個人簡介」網頁。你不需要擔心樣式（CSS），只要專注於使用正確的 HTML 標籤來組織內容即可。
+                </p>
+                <ul class="list-disc list-inside text-slate-600 space-y-2 ml-2">
+                    <li>了解 HTML 文件的基本結構 (<code>&lt;html&gt;</code>, <code>&lt;head&gt;</code>, <code>&lt;body&gt;</code>)</li>
+                    <li>使用標題標籤 (<code>&lt;h1&gt;</code> 到 <code>&lt;h3&gt;</code>)</li>
+                    <li>使用段落標籤 (<code>&lt;p&gt;</code>)</li>
+                    <li>建立清單 (無序 <code>&lt;ul&gt;</code>, 有序 <code>&lt;ol&gt;</code>)</li>
+                    <li>插入圖片 (<code>&lt;img&gt;</code>)</li>
+                    <li>建立超連結 (<code>&lt;a&gt;</code>)</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden mb-8">
+            <div class="border-b border-slate-200 bg-slate-50 px-6 py-4">
+                <h2 class="text-xl font-semibold text-slate-800 flex items-center">
+                    <svg class="w-6 h-6 mr-2 text-emerald-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"></path></svg>
+                    具體要求
+                </h2>
+            </div>
+            <div class="p-6">
+                <p class="text-slate-600 mb-4 font-medium">請建立一個名為 <code>index.html</code> 的檔案，並包含以下內容：</p>
+                
+                <div class="space-y-6">
+                    <div class="flex items-start">
+                        <div class="flex-shrink-0 h-8 w-8 rounded-full bg-emerald-100 flex items-center justify-center text-emerald-600 font-bold mr-4">1</div>
+                        <div>
+                            <h3 class="text-lg font-medium text-slate-800">基本結構與標題</h3>
+                            <p class="text-slate-600 mt-1">包含標準的 HTML5 骨架。網頁標題（在瀏覽器分頁上顯示的字）應為「我的個人簡介」。</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start">
+                        <div class="flex-shrink-0 h-8 w-8 rounded-full bg-emerald-100 flex items-center justify-center text-emerald-600 font-bold mr-4">2</div>
+                        <div>
+                            <h3 class="text-lg font-medium text-slate-800">主標題與圖片</h3>
+                            <p class="text-slate-600 mt-1">使用 <code>&lt;h1&gt;</code> 標籤顯示你的名字。在其下方放入一張代表你的圖片（可以使用真實照片或網頁佔位圖片，需加上 <code>alt</code> 屬性）。</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start">
+                        <div class="flex-shrink-0 h-8 w-8 rounded-full bg-emerald-100 flex items-center justify-center text-emerald-600 font-bold mr-4">3</div>
+                        <div>
+                            <h3 class="text-lg font-medium text-slate-800">自我介紹</h3>
+                            <p class="text-slate-600 mt-1">使用 <code>&lt;h2&gt;</code> 標題寫上「關於我」，並在其下方使用 <code>&lt;p&gt;</code> 標籤寫 1-2 段簡單的自我介紹。</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start">
+                        <div class="flex-shrink-0 h-8 w-8 rounded-full bg-emerald-100 flex items-center justify-center text-emerald-600 font-bold mr-4">4</div>
+                        <div>
+                            <h3 class="text-lg font-medium text-slate-800">興趣清單</h3>
+                            <p class="text-slate-600 mt-1">使用 <code>&lt;h2&gt;</code> 標題寫上「我的興趣」，下方使用無序清單 (<code>&lt;ul&gt;</code>) 列出至少三項興趣。</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start">
+                        <div class="flex-shrink-0 h-8 w-8 rounded-full bg-emerald-100 flex items-center justify-center text-emerald-600 font-bold mr-4">5</div>
+                        <div>
+                            <h3 class="text-lg font-medium text-slate-800">聯絡方式</h3>
+                            <p class="text-slate-600 mt-1">使用 <code>&lt;h2&gt;</code> 標題寫上「聯絡我」。包含一個連結 (<code>&lt;a&gt;</code>) 連向你的 GitHub、部落格或任何社交媒體（可以使用 <code>target="_blank"</code> 讓連結在新分頁開啟）。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden mb-8">
+            <div class="border-b border-slate-200 bg-slate-50 px-6 py-4">
+                <h2 class="text-xl font-semibold text-slate-800 flex items-center">
+                    <svg class="w-6 h-6 mr-2 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                    畫面示意圖
+                </h2>
+            </div>
+            
+            <div class="p-6 bg-slate-50">
+                <p class="text-slate-600 mb-4">當你在瀏覽器開啟你的 <code>index.html</code> 時，它應該會看起來像下面這個樣子：</p>
+                
+                <div class="border border-slate-300 rounded-lg overflow-hidden shadow-md bg-white">
+                    <!-- Browser Header -->
+                    <div class="bg-slate-200 px-4 py-2 border-b border-slate-300 flex items-center gap-2">
+                        <div class="w-3 h-3 rounded-full bg-red-400"></div>
+                        <div class="w-3 h-3 rounded-full bg-yellow-400"></div>
+                        <div class="w-3 h-3 rounded-full bg-green-400"></div>
+                        <div class="ml-4 bg-white px-3 py-1 text-xs text-slate-500 rounded-md flex-1 truncate font-mono">
+                            file:///C:/Users/student/Desktop/index.html
+                        </div>
+                    </div>
+                    
+                    <!-- Browser Content (Simulating default browser styles for pure HTML) -->
+                    <div class="p-6 overflow-x-auto" style="font-family: 'Times New Roman', Times, serif; color: black; line-height: normal;">
+                        <h1 style="font-size: 2em; font-weight: bold; margin-bottom: 0.67em;">王小明 (Ming Wang)</h1>
+                        
+                        <img src="https://placehold.co/200x200/e2e8f0/475569?text=Profile+Pic" alt="王小明的個人照" style="margin-bottom: 1em;">
+                        
+                        <h2 style="font-size: 1.5em; font-weight: bold; margin-top: 0.83em; margin-bottom: 0.83em;">關於我</h2>
+                        <p style="margin-top: 1em; margin-bottom: 1em;">你好！我是王小明，目前正在學習網頁開發技術。</p>
+                        <p style="margin-top: 1em; margin-bottom: 1em;">我對寫程式、解決問題以及創造酷炫的網頁應用程式充滿熱情。希望能盡快掌握前端技術！</p>
+                        
+                        <h2 style="font-size: 1.5em; font-weight: bold; margin-top: 0.83em; margin-bottom: 0.83em;">我的興趣</h2>
+                        <ul style="list-style-type: disc; padding-left: 40px; margin-top: 1em; margin-bottom: 1em;">
+                            <li>閱讀科幻小說</li>
+                            <li>打籃球</li>
+                            <li>玩獨立遊戲</li>
+                        </ul>
+                        
+                        <h2 style="font-size: 1.5em; font-weight: bold; margin-top: 0.83em; margin-bottom: 0.83em;">聯絡我</h2>
+                        <p style="margin-top: 1em; margin-bottom: 1em;">你可以透過我的 <a href="#" style="color: #0000EE; text-decoration: underline;">GitHub 個人檔案</a> 找到我。</p>
+                    </div>
+                </div>
+
+                <div class="mt-4 p-4 bg-amber-50 rounded-md border border-amber-200 flex items-start">
+                    <span class="text-amber-500 mr-2">💡</span>
+                    <p class="text-sm text-amber-800">
+                        <strong>提醒：</strong> 因為我們還沒有加上 CSS 樣式，所以網頁呈現白底黑字、新細明體（或 Times New Roman），連結是標準的藍色底線，這些都是<strong>完全正常</strong>的！這個階段請將重點放在「使用正確的 HTML 標籤結構」。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-indigo-50 rounded-xl border border-indigo-100 p-6">
+            <h2 class="text-xl font-semibold text-indigo-900 mb-4 flex items-center justify-center">
+                <svg class="w-6 h-6 mr-2" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0112 6.836c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.161 22 16.418 22 12c0-5.523-4.477-10-10-10z"></path></svg>
+                繳交方式：Git 與 GitHub
+            </h2>
+            <div class="text-indigo-800 max-w-2xl mx-auto">
+                <p class="mb-4 text-center">請練習使用 Git 進行版本控制，並將完成的作業推送到你的 GitHub 上：</p>
+                <ol class="list-decimal list-inside space-y-3 bg-white/50 p-4 rounded-lg border border-indigo-100">
+                    <li>打開終端機，在你的作業資料夾中初始化 Git：<br><code class="bg-white px-2 py-1 rounded text-indigo-600 text-sm shadow-sm inline-block mt-1">git init</code></li>
+                    <li>將 <code>index.html</code> 加入暫存區：<br><code class="bg-white px-2 py-1 rounded text-indigo-600 text-sm shadow-sm inline-block mt-1">git add index.html</code></li>
+                    <li>提交你的變更：<br><code class="bg-white px-2 py-1 rounded text-indigo-600 text-sm shadow-sm inline-block mt-1">git commit -m "完成 HTML 個人簡介作業"</code></li>
+                    <li>在 GitHub 上建立一個新的公開 Repository（例如命名為 <code>html-practice</code>）。</li>
+                    <li>將本地端與遠端 Repository 連結並推上去：<br>
+                        <code class="bg-white px-2 py-1 rounded text-indigo-600 text-sm shadow-sm inline-block mt-1 mb-1">git remote add origin &lt;你的 GitHub Repo 網址&gt;</code><br>
+                        <code class="bg-white px-2 py-1 rounded text-indigo-600 text-sm shadow-sm inline-block">git push -u origin main</code>
+                    </li>
+                    <li class="pt-2 border-t border-indigo-200 mt-2 font-medium">最後，請將你的 <strong>GitHub Repository 網址</strong> 貼到作業繳交區。</li>
+                </ol>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>
